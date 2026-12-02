@@ -17,6 +17,7 @@ export const blogTranslations: readonly Partial<Record<Locale, string>>[] = [
   { pl: 'czy-reklama-na-amazonie-to-koniecznosc' },
   { pl: 'czy-warto-sprzedawac-na-amazonie' },
   { en: 'stoveshelf-from-50-units-to-10-million-on-amazon' },
+  { en: 'does-amazon-advertising-affect-organic-rankings' },
 ]
 
 export function hasBlog(locale: Locale): boolean {

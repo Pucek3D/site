@@ -48,6 +48,89 @@ const list = (...items: string[]): Block => ({ type: 'list', items })
 
 const posts: Post[] = [
   {
+    slug: 'does-amazon-advertising-affect-organic-rankings',
+    locale: 'en',
+    title: 'Does Amazon Advertising Affect Organic Rankings?',
+    category: 'Amazon PPC',
+    published: '2026-12-02',
+    modified: '2026-12-02',
+    seo: {
+      title: 'Does Amazon PPC Affect Organic Rankings?',
+      description: 'Amazon PPC is not a direct organic ranking boost. Learn how advertising can drive sales and performance signals that support organic visibility.',
+      ogTitle: 'Does Amazon Advertising Affect Organic Rankings?',
+      ogDescription: 'PPC can support organic growth on Amazon, but not through a direct ranking boost. Here is how the mechanism actually works.',
+      keywords: [
+        'Amazon PPC organic ranking',
+        'does Amazon advertising affect organic ranking',
+        'Amazon PPC and organic sales',
+        'Amazon organic visibility',
+        'Amazon product launch PPC',
+        'Amazon conversion rate',
+      ],
+    },
+    cover: {
+      src: '/images/blog/does-amazon-advertising-affect-organic-rankings.png',
+      alt: 'A woman in a black blazer beside a laptop showing a sponsored product in Amazon search results, with a chart linking PPC visibility, sales and organic growth.',
+      width: 1671,
+      height: 941,
+    },
+    sections: [
+      {
+        blocks: [
+          p('Does promoting products on Amazon affect their organic ranking?'),
+          p('This is one of the questions I hear quite often when managing Amazon PPC.'),
+          lead('The short answer is: yes — but not in the way you might think.'),
+          p('Amazon does not work on a simple formula of:'),
+          quote('“Spend more on advertising → get a higher organic ranking.”'),
+          p('Advertising itself is therefore not a direct “boost” to organic rankings. But the mechanism behind it is more interesting.'),
+        ],
+      },
+      {
+        heading: 'PPC can help drive organic sales',
+        blocks: [
+          p('Imagine launching a new product on Amazon.'),
+          p('The product has no sales history, very few reviews, and barely appears in organic search results.'),
+          p('We launch PPC campaigns. Advertising gets the product in front of relevant shoppers.'),
+          p('They click → visit the listing → some of them purchase.'),
+          p('And this is where PPC can start having an indirect impact on organic performance.'),
+          p('Amazon looks at signals such as sales, conversion and product performance for specific search terms. If a product starts generating strong sales for particular keywords, it may gradually gain more organic visibility for those search terms.'),
+          p('So the potential chain looks like this:'),
+          lead('PPC → more visibility → more traffic → sales → stronger performance signals → potential organic growth'),
+          p('That is why, when launching a new product on Amazon, I don’t look at PPC simply as a tool for generating sales here and now.'),
+          p('PPC can also be a tool for building organic visibility. But there is an important condition.'),
+        ],
+      },
+      {
+        heading: 'Sales alone are not enough',
+        blocks: [
+          p('If your advertising generates lots of clicks but the product doesn’t convert, increasing the budget is unlikely to solve the problem.'),
+          p('Before increasing PPC spend, it’s worth checking:'),
+          list(
+            'Does the product actually meet customer needs?',
+            'Is the listing properly optimised?',
+            'Is the price competitive?',
+            'Do we have enough high-quality reviews?',
+            'Are we targeting the right keywords?',
+            'Are CTR and conversion rate at a healthy level?',
+            'Is the budget being allocated to campaigns that actually generate sales?',
+          ),
+        ],
+      },
+      {
+        heading: 'PPC and organic search are not separate worlds',
+        blocks: [
+          p('Amazon PPC and organic search should not be treated as two completely separate worlds.'),
+          p('Well-managed advertising can generate traffic, sales and valuable data that help build a product’s organic visibility.'),
+          p('So, in my opinion, the better question isn’t:'),
+          quote('“Does advertising improve organic ranking?”'),
+          p('It’s:'),
+          quote('“How can we use PPC to build the sales and performance signals that support organic growth?”'),
+          lead('That’s where PPC becomes part of a broader Amazon growth strategy.'),
+        ],
+      },
+    ],
+  },
+  {
     slug: 'czy-reklama-na-amazonie-to-koniecznosc',
     locale: 'pl',
     title: 'Czy reklama na Amazonie to konieczność?',
