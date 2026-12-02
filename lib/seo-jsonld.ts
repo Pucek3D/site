@@ -105,7 +105,12 @@ export function articleJsonLd(post: Post) {
         keywords: post.seo?.keywords.join(', '),
         image: { '@type': 'ImageObject', url: `${siteConfig.url}${post.cover.src}`, width: post.cover.width, height: post.cover.height, caption: post.cover.alt },
         author: { '@type': 'Organization', '@id': orgId, name: siteConfig.name },
-        publisher: { '@id': orgId }, isPartOf: { '@type': 'Blog', '@id': `${blogUrl}#blog`, url: blogUrl },
+        // The Organization node is only emitted on the homepage, so a bare @id would not resolve on an article page.
+        publisher: {
+          '@type': 'Organization', '@id': orgId, name: siteConfig.name, url: siteConfig.url,
+          logo: { '@type': 'ImageObject', url: `${siteConfig.url}/og/adelier-logo-square.png`, width: 512, height: 512 },
+        },
+        isPartOf: { '@type': 'Blog', '@id': `${blogUrl}#blog`, url: blogUrl },
         breadcrumb: { '@id': `${url}#breadcrumb` },
       },
     ],
